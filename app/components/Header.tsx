@@ -18,7 +18,14 @@ export default function Header() {
         </div>
 
         <button className="p-2 bg-[#E8EDF2] rounded-[20px] shadow-sm hover:bg-[#dce4eb] transition">
-          🔔
+          
+           <Image
+            src="/assets/icons/bell-icon.png"
+            alt="Picture of the author"
+            width={14}
+            height={14}
+            className="object-cover"
+          />
         </button>
 
         <div className="w-8 h-8 rounded-full bg-gray-300 overflow-hidden relative">
